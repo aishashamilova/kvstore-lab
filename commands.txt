@@ -1,0 +1,20 @@
+SIZE
+SET carol 300
+SET alice 100
+SET bob 200
+GET alice
+EXISTS dave
+SET alice 150
+GET alice
+LIST
+PREFIX a
+RANGE bob carol
+RENAME alice anna
+GET alice
+GET anna
+RENAME anna bob
+LIST
+DELETE carol
+EXISTS carol
+SIZE
+LIST
